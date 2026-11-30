@@ -1,7 +1,7 @@
 {
-  "id": "com.example.my_mod",
-  "name": "My Mod",
-  "version": "@PROJECT_VERSION@",
-  "author": "You",
-  "description": "An example Dusklight mod"
+  "id": "com.custom.sekiro_combat",
+  "name": "Sekiro Combat test",
+  "version": "0.1.0",
+  "author": "allen",
+  "description": "Sekiro combat test"
 }
